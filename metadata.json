@@ -1,0 +1,6 @@
+{
+  "name": "Golden Orchard",
+  "description": "Harvested Richness, Delivered Fresh. Premium dry fruits, orchard nuts, dates, seeds, and curated gift hampers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "./styles/variables.css";
+
+@theme {
+  --color-olive: #68784B;
+  --color-olive-hover: #57663D;
+  --color-sage: #A9B49A;
+  --color-cream: #F5F1E6;
+  --color-almond: #D6B98C;
+  --color-brown: #3B3028;
+  --color-white: #FFFFFF;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    font-family: var(--font-primary);
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    font-family: var(--font-primary);
+    font-size: clamp(0.875rem, 0.95vw, 0.9375rem);
+    line-height: var(--line-height-body);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    color: var(--color-brown);
+    text-wrap: balance;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: clamp(1.625rem, 2.2vw, 2rem);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  h3 {
+    font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  h4 {
+    font-size: clamp(1rem, 1.2vw, 1.1875rem);
+    line-height: 1.35;
+    font-weight: 600;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-olive);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle section fade-in */
+@keyframes fadeInSection {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-section {
+  animation: fadeInSection 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-section,
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
