@@ -1,11 +1,10 @@
 export const SITE_CONFIG = {
   brandName: 'Golden Orchard',
   tagline: 'Harvested Richness, Delivered Fresh.',
-  // Configurable placeholders per strict contact rules (replace with verified details before go-live)
-  phone: '{{PHONE}}',
-  email: '{{EMAIL}}',
-  address: '{{ADDRESS}}',
-  whatsappNumber: '{{WHATSAPP_NUMBER}}',
+  phone: '9542921225',
+  email: 'goldenorchad@gmail.com',
+  address: 'Hyderabad, Madhapur',
+  whatsappNumber: '9542921225',
   supportHours: 'Monday – Saturday, 9:30 AM – 6:30 PM IST',
   storeTimings: 'Monday – Sunday, 10:00 AM – 8:00 PM IST',
   social: {
