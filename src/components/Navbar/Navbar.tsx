@@ -52,8 +52,7 @@ export const Navbar: React.FC = () => {
   };
 
   return (
-    /* CRITICAL: Never use position: sticky or position: fixed on the navbar. Must scroll naturally out of view. */
-    <header className="relative bg-cream border-b border-sage/40 w-full z-30">
+    <header className="sticky top-0 bg-cream border-b border-sage/40 w-full z-30">
       {/* Slim Dismissible Announcement Bar */}
       {showAnnouncement && (
         <div className="bg-brown text-cream text-xs py-2 px-4">
